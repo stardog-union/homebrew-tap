@@ -1,6 +1,6 @@
 cask "stardog" do
-  version "12.2.4"
-  sha256 "5921df2f4cf80e2c78e49a42104229baa3713dc3243127801c2cf2cbe32818bb"
+  version "12.3.0"
+  sha256 "567a7e464d971ccabb9fa9c1ad51ca2bbb396fc13dd5d2d1157de8152461be62"
 
   url "https://downloads.stardog.com/stardog/stardog-cli-latest.zip"
   name "Stardog"
